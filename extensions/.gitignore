@@ -1,0 +1,61 @@
+# General
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.swp
+*.bak
+*.tmp
+*.log
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.ENV/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Pyrevit specific (compiled extension caches, logs, deployments)
+pyrevit_config.ini
+pyrevit.runtime.*
+pyrevit_*.log
+pyrevit_user_config.json
+pyrevit_dev.log
+pyrevitdev.log
+pyrevit_loader.log
+
+# PyRevit build/dist artifacts
+dist/
+build/
+*.egg-info/
+Release/
+pyrevit_output/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test outputs
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# Pipenv
+Pipfile.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.dmypy.json.*/
